@@ -1,3 +1,3 @@
-My name is HAfiz Ahmad Ayyan Asjad.
+My name is Ahmad Ayyan Asjad.
 I am learning Git and GitHub.
 This is my first repository.
